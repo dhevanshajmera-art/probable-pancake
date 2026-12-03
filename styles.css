@@ -22,7 +22,7 @@ body {
 
 .container {
     height: 90vh;
-    width: 180vmin;
+    width: 90%;
     display: flex;
     justify-content: center;
     align-items: center;
