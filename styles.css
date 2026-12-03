@@ -11,6 +11,7 @@ body {
     border-radius: 2rem;
     border: solid 1vmin #6f0303;
     scroll-behavior: smooth;
+    width:100%;
 }
 
 .gamename {
