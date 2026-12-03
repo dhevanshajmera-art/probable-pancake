@@ -60,7 +60,7 @@ body {
 
 .box {
     height: 18vmin;
-    width: 18vmin;
+    width: 90%;
     background-color: #cf0e0e;
     border-radius: 2rem;
     border: none;
@@ -90,7 +90,7 @@ body {
 
 .opt1 {
     height: 50vh;
-    width: 180vmin;
+    width: 90%;
     border-radius: 2rem;
     border: solid 1vmin #6f0303;
     font-size: 3vmin;
@@ -102,7 +102,7 @@ body {
 
 .result {
     height: 60vh;
-    width: 180vmin;
+    width: 90%;
     border-radius: 2rem;
     border: solid 1vmin #6f0303;
     font-size: 6vmin;
